@@ -1,0 +1,111 @@
+{
+  "ja": "えっ、本当に？ふふっ、やったじゃない。",
+  "zh": "诶，真的？呵呵，你做到了嘛。",
+  "delivery": {
+    "mood": "surprised",
+    "shift": {
+      "at": "ふふっ",
+      "mood": "happy"
+    }
+  },
+  "url": "/emotion/surprise.mp3",
+  "label": "情绪试听 · Eleven v3",
+  "cues": [
+    {
+      "char": "え",
+      "start": 0.213,
+      "end": 0.24
+    },
+    {
+      "char": "っ",
+      "start": 0.24,
+      "end": 0.32
+    },
+    {
+      "char": "、",
+      "start": 0.32,
+      "end": 0.88
+    },
+    {
+      "char": "本",
+      "start": 0.88,
+      "end": 1.067
+    },
+    {
+      "char": "当",
+      "start": 1.067,
+      "end": 1.253
+    },
+    {
+      "char": "に",
+      "start": 1.253,
+      "end": 1.44
+    },
+    {
+      "char": "？",
+      "start": 1.44,
+      "end": 2.16
+    },
+    {
+      "char": "ふ",
+      "start": 2.288,
+      "end": 2.32
+    },
+    {
+      "char": "ふ",
+      "start": 2.32,
+      "end": 2.4
+    },
+    {
+      "char": "っ",
+      "start": 2.4,
+      "end": 2.48
+    },
+    {
+      "char": "、",
+      "start": 2.48,
+      "end": 2.8
+    },
+    {
+      "char": "や",
+      "start": 2.8,
+      "end": 3.12
+    },
+    {
+      "char": "っ",
+      "start": 3.12,
+      "end": 3.24
+    },
+    {
+      "char": "た",
+      "start": 3.24,
+      "end": 3.36
+    },
+    {
+      "char": "じ",
+      "start": 3.36,
+      "end": 3.46
+    },
+    {
+      "char": "ゃ",
+      "start": 3.46,
+      "end": 3.56
+    },
+    {
+      "char": "な",
+      "start": 3.56,
+      "end": 3.66
+    },
+    {
+      "char": "い",
+      "start": 3.66,
+      "end": 3.76
+    },
+    {
+      "char": "。",
+      "start": 3.76,
+      "end": 4.48
+    }
+  ],
+  "turnAt": 2.288
+}
